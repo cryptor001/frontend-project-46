@@ -19,5 +19,8 @@
   },
   "bin": {
     "gendiff": "bin/gendiff.js"
+  },
+  "dependencies": {
+    "lodash": "^4.18.1"
   }
 }
