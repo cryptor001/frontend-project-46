@@ -7,6 +7,7 @@ const { values, positionals } = parseArgs({
     format: {
       type: 'string',
       short: 'f',
+      default: 'stylish',
     },
     help: {
       type: 'boolean',
@@ -24,7 +25,7 @@ Compares two configuration files and shows a difference.
 
 Options:
   -V, --version        output the version number
-  -f, --format <type>  output format
+  -f, --format <type>  output format (default: "stylish")
   -h, --help           display help for command`);
   process.exit(0);
 }
@@ -32,5 +33,5 @@ Options:
 const [filepath1, filepath2] = positionals;
 
 if (filepath1 && filepath2) {
-  console.log(genDiff(filepath1, filepath2));
+  console.log(genDiff(filepath1, filepath2, values.format));
 }
