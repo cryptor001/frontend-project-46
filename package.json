@@ -1,0 +1,23 @@
+{
+  "name": "@hexlet/code",
+  "version": "1.0.0",
+  "description": "[![hexlet-check](https://github.com/cryptor001/frontend-project-46/actions/workflows/hexlet-check.yml/badge.svg)](https://github.com/cryptor001/frontend-project-46/actions)",
+  "homepage": "https://github.com/cryptor001/frontend-project-46#readme",
+  "bugs": {
+    "url": "https://github.com/cryptor001/frontend-project-46/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cryptor001/frontend-project-46.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "bin": {
+    "gendiff": "bin/gendiff.js"
+  }
+}
